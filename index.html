@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AJAX — поиск</title><link rel="stylesheet" href="styles.css"><script defer src="js/api.js"></script><script defer src="js/search.js"></script></head>
+<body><header class="site-header"><a class="brand" href="index.html">AJAX LAB</a><nav aria-label="Разделы"><a href="index.html" aria-current="page">Поиск</a><a href="news.html">Новости</a><a href="schedule.html">Расписание</a></nav></header>
+<main class="shell search-shell"><h1>Поиск пользователей</h1><p class="intro">Поиск по именам из файла ajax.php.</p>
+<form class="search-form" id="search-form" role="search"><label class="sr-only" for="search-query">Имя пользователя</label><input id="search-query" type="search" placeholder="Например, Alex" autocomplete="off" maxlength="100"><button type="submit" class="search-button" aria-label="Найти"><span aria-hidden="true">⌕</span></button></form>
+<section class="white-panel" aria-labelledby="results-heading"><h2 class="bar-title" id="results-heading">Результаты поиска</h2><p class="status" id="search-status" role="status">Загрузка пользователей…</p><ul class="result-list" id="search-results"></ul><button class="button load-more" id="load-more" type="button" hidden>Загрузить ещё 10</button></section>
+</main><footer>Учебная работа · AJAX и JSON</footer></body></html>
